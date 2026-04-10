@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vuzz-local.github.io/elevate-flood-restor-10e44/sitemap.xml
